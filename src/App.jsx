@@ -1,8 +1,8 @@
 // src/App.jsx
 import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
-import Inicio from './pages/inicio';
+import Inicio from './pages/Inicio';
 import Ler from './pages/Ler';
-import Criar from './pages/criar';
+import Criar from './pages/Criar';
 import Alterar from './pages/Alterar';
 import Apagar from './pages/Apagar';
 
